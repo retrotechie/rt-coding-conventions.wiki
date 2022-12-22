@@ -1,6 +1,15 @@
-# Python naming conventions
+# Contains
 
-## Function name
+- [Function name](#function-name)
+- [Variable name](#variable-name)
+- [Class name](#class-name)
+- [Method name](#method-name)
+- [Constant name](#constant-name)
+- [Object name](#object-name)
+- [Module name](#module-name)
+- [Package name](#package-name)
+
+# Function name
 
 ```python
 def function_name():
@@ -9,7 +18,7 @@ def function_name():
 - lowecase, underscore(\_) to separate words
 - Starts with a verb
 
-## Variable name
+# Variable name
 
 ```python
 public_variable = "Public variable value"
@@ -19,7 +28,7 @@ __private_variable = "Private variable value
 - lowercase, underscore(\_) to separate words
 - Meaningful name (Ex: "student" instead of "s")
 
-## Class name
+# Class name
 
 ```python
 class MyClass
@@ -30,7 +39,7 @@ class MyClass
 
 - lowercase, Underscore(\_) to separate words
 
-## Method name
+# Method name
 
 ```python
 class MyClass:
@@ -50,7 +59,7 @@ obj._MyClass__privateVariable   # Calling the private variable in classes throug
 - Double underscore(\_\_) for non-public method (\_public, \_\_private)
 - Name mangling for accessing private methods/variables (\_Class**method or \_Class**variable)
 
-## Constant name
+# Constant name
 
 ```python
 PI_NUMBER = 3.14
@@ -58,7 +67,7 @@ PI_NUMBER = 3.14
 
 - UPPERCASE, underscore(\_) to separate words
 
-## Object name
+# Object name
 
 ```python
 class MyClass:
@@ -70,7 +79,7 @@ object_name = MyClass()
 
 - lowercase, underscore(\_) to separate words
 
-## File / Module name
+# Module name
 
 ```shell
 my_file.py
@@ -78,7 +87,7 @@ my_file.py
 
 - lowercase, underscore(\_) to separate words
 
-## Package name
+# Package name
 
 ```shell
 from packagename.module_name import *
