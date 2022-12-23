@@ -57,6 +57,7 @@ Issue #5
   - Contains BREAKING CHANGE, external links, issue reference and other meta-information.
   - BREAKING CHANGE must be indicated at the very beginning of the footer, adds ! right after commit type to draw attention.
   - Uses Close/Fix/Resolve <issue_id> for PR stage only (Fix/Resolve for PR request, Close for PR review).
+- Uses backtick for `code reference`, bold font for <b>file name</b>.
 
 - Set up rulers to calculate characters
 ```zsh
