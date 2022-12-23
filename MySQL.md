@@ -1,0 +1,4 @@
+- Databases: only lowercased e.g. databasename
+- Tables: PascalCase e.g TableName
+- Columns: lowercase_underscore e.g column_name
+- SQL commands, datatypes and constraints: ALLCAPS e.g DEFAULT, PRIMARY KEY 
