@@ -14,13 +14,13 @@
 - style: changes related to coding style (indentation, brackets, new lines, etc)
 - docs: documentation changes
 - build: changes for build or setup (npm, dependencies, CI/CD, build tool, project version, etc)
-- ops: operations changes (deployment, backup, recovery, infrastructure, etc)
 - chore: grunt tasks, no production or testing code changes (.gitignore, .gitattributes, etc)
-- cicd: CI/CD configuration changes (Jenkins, Travis, SauceLabs, etc)
+- ci: CI/CD configuration changes (Jenkins, Travis, SauceLabs, etc)
   - test: adds tests or corrects existing tests
 - container: changes related to container configuration (Docker, Kubernetes, etc)
 - release: identifies a commit for an official release
 - security: changes related to project privacy/security (credentials, etc)
+- ops: operations changes (deployment, backup, recovery, infrastructure, etc)
 
 # Commit Structure
 ```zsh
@@ -41,6 +41,7 @@ Issue #5
 ```
 
 <u> Notes: </u>
+- No <b>Markdown</b> syntax
 - Scope must be noun and represents teh section of the code base.
 - Subject:
   - Uses imperative, present tense ("add" instead of "adds" or "added").
@@ -56,8 +57,16 @@ Issue #5
 - Footer:
   - Contains BREAKING CHANGE, external links, issue reference and other meta-information.
   - BREAKING CHANGE must be indicated at the very beginning of the footer, adds ! right after commit type to draw attention.
-  - Uses Close/Fix/Resolve <issue_id> for PR stage only (Fix/Resolve for PR request, Close for PR review).
-- Uses backtick for `code reference`, bold font for <b>file name</b>.
+- Uses backtick for `code reference`.
+- Uses [] for reference, e.g.
+```zsh
+<body>
+[Something] is mentioned here.
+
+<footer>
+Links:
+[Something]: hyperlink
+```
 
 - Set up rulers to calculate characters
 ```zsh
@@ -71,8 +80,15 @@ $ git config core.editor "code --wait"
 
 # Reference
 
-- [Commit Messages Convention](https://kapeli.com/cheat_sheets/Conventional_Commits.docset/Contents/Resources/Documents/index)
+- [Git commit emoji](https://nitayneeman.com/posts/understanding-semantic-commit-messages-using-git-and-angular/#using-emojis)
+- [Gitmoji](https://gitmoji.dev/)
+- [Commit messages convention](https://kapeli.com/cheat_sheets/Conventional_Commits.docset/Contents/Resources/Documents/index)
+- [Git commit messages](https://robertcooper.me/post/git-commit-messages)
+- [How to write a good commit message](https://medium.com/@hritik.jaiswal/how-to-write-a-good-commit-message-9d2d533b9052)
+- [Commit messages guidelines](https://gist.github.com/robertpainsi/b632364184e70900af4ab688decf6f53)
+- [Angular commit messages convention](https://gist.github.com/brianclements/841ea7bffdb01346392c)
+- [Conventional commits](https://www.conventionalcommits.org/en/v1.0.0/)
 
 ### See also
 
-- [Basic markdown syntax](https://www.markdownguide.org/basic-syntax/)
+- [Emoji](https://getemoji.com/)
