@@ -92,3 +92,4 @@ $ git config core.editor "code --wait"
 ### See also
 
 - [Emoji](https://getemoji.com/)
+- [Update/Modify/Change/Create/Add/Delete/Remove](https://ux.stackexchange.com/questions/43174/update-vs-modify-vs-change-create-vs-add-delete-vs-remove)
