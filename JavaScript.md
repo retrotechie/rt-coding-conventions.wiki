@@ -1,4 +1,4 @@
-# Contains
+# Contents
 
 - [Variables](#variables)
 - [Functions](#functions)
