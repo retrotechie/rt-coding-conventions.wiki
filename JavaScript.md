@@ -7,6 +7,7 @@
 - [Methods](#methods)
 - [Private](#private)
 - [Files](#files)
+- [Directories](#directories)
 - [Notes](#notes)
 
 # Variables
@@ -84,6 +85,18 @@ import ComponentFile from './ComponentFile';
 const componentInstance = <ComponentFile />;
 ```
 
+# Directories
+
+```js
+// JS frontend - components (PascalCase)
+- components/
+  - ComponentName/
+
+// JS backend (kebab-case)
+- services/
+  - service-name/
+```
+
 ---
 
 # **Notes**
@@ -126,3 +139,4 @@ const componentInstance = <ComponentFile />;
 ### Reference
 
 - [React Airbnb Style](https://airbnb.io/javascript/react/)
+- [Folder structures to organize React project](https://reboot.studio/blog/folder-structures-to-organize-react-project/)
