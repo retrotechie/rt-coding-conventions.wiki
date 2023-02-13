@@ -1,4 +1,4 @@
-# Contains
+# Contents
 
 - [Commit Type](#1-commit-type)
 - [Commit Structure](#2-commit-structure)
