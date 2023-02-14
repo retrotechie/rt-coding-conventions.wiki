@@ -14,10 +14,12 @@
 - style: changes related to coding style (indentation, brackets, new lines, etc)
 - docs: documentation changes
 - build: changes for build or setup (npm, dependencies, CI/CD, build tool, project version, etc)
-- chore: grunt tasks, no production or testing code changes (.gitignore, .gitattributes, etc)
+  - chore: grunt tasks, no production or testing code changes (.gitignore, .gitattributes, etc)
 - ci: CI/CD configuration changes (Jenkins, Travis, SauceLabs, etc)
-  - test: adds tests or corrects existing tests
-- container: changes related to container configuration (Docker, Kubernetes, etc)
+  - container: changes related to container configuration (Docker, Kubernetes, etc)
+- test: adds tests or corrects existing tests
+
+### Worth mentioning (need to verify usage)
 - release: identifies a commit for an official release
 - security: changes related to project privacy/security (credentials, etc)
 - ops: operations changes (deployment, backup, recovery, infrastructure, etc)
