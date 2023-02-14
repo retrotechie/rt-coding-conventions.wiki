@@ -42,7 +42,7 @@ Issue #5
 
 <u> Notes: </u>
 - No <b>Markdown</b> syntax
-- Scope must be noun and represents teh section of the code base.
+- Scope must be noun and represents the section of the code base and written in lowercase.
 - Subject:
   - Uses imperative, present tense ("add" instead of "adds" or "added").
   - No dot(.) at end.
